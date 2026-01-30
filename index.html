@@ -73,11 +73,26 @@
 <button id="copy-btn" class="secondary" aria-disabled="true">复制内容 / Copy</button>
  </div>
 <div class="result" id="read-result"></div>
- </section>
- </div>
+</section>
+<section class="card">
+<h2>汉字方块练习 / Falling Characters</h2>
+<div class="row game-wrap">
+<div class="board-wrapper">
+<canvas id="block-canvas" width="280" height="560" aria-label="character board"></canvas>
+<div class="game-status" id="game-status" role="status" aria-live="polite"></div>
+</div>
+<div class="game-info">
+<h3>落地拼音</h3>
+<div class="pinyin-display" id="pinyin-display" aria-live="polite">等待落地的汉字…</div>
+<p class="hint">方向键控制：← → 移动，↓ 加速下落。</p>
+<button id="restart-btn" class="secondary">重新开始</button>
+</div>
+</div>
+</section>
+</div>
 <footer>
 <span>本地运行，数据不上传</span>
- </footer>
+</footer>
 </div>
 <script src="app.js"></script>
 </body>

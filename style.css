@@ -23,3 +23,11 @@ button[aria-disabled=true]{opacity:.5;pointer-events:none}
 .result{margin-top:10px;padding:10px;border-radius:8px;background:#0d1218;border:1px solid var(--border);word-break:break-all}
 a.secondary{display:inline-block;margin-top:12px;text-decoration:none;background:#243041;color:#d0d6dc;padding:10px 14px;border-radius:8px}
 footer{margin-top:16px;color:var(--muted);font-size:12px}
+.game-wrap{align-items:stretch}
+.board-wrapper{background:#0d1218;border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+#block-canvas{background:#0b0f14;border:1px solid var(--border);border-radius:8px;width:100%;height:auto}
+.game-status{min-height:24px;font-size:14px;color:var(--muted)}
+.game-info{flex:1;min-width:200px;background:#0d1218;border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.game-info h3{margin:0;font-size:16px}
+.pinyin-display{min-height:48px;display:flex;align-items:center;justify-content:center;border:1px dashed var(--border);border-radius:8px;font-size:20px;background:#0b0f14}
+.hint{margin:0;color:var(--muted);font-size:12px}
